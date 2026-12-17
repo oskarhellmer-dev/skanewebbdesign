@@ -1,0 +1,1 @@
+const e="https://skanewebbdesign.se";function n(m){return{"@context":"https://schema.org","@type":"BreadcrumbList",itemListElement:[{"@type":"ListItem",position:1,name:"Hem",item:e},...m.map((t,s)=>({"@type":"ListItem",position:s+2,name:t.name,item:`${e}${t.path}`}))]}}export{n as b};

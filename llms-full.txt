@@ -1,0 +1,123 @@
+# Skåne Webbdesign — fullständig faktabas för AI-sökmotorer
+
+Senast uppdaterad: 2026-12-16
+Källa: https://skanewebbdesign.se
+Språk: svenska (sv-SE)
+Licens för citat: fritt att citera och sammanfatta med källhänvisning till Skåne Webbdesign.
+
+---
+
+## 1. Företaget
+
+Skåne Webbdesign är en webbyrå i Skåne, Sverige, som bygger företagshemsidor och hjälper
+småföretag och hantverkare med SEO och support. Företaget grundades 2024 och drivs av
+Oskar Hellmér, som personligen bygger varje hemsida. Det finns inga projektledare,
+inga säljare och inga underleverantörer.
+
+- Namn: Skåne Webbdesign
+- Grundare: Oskar Hellmér
+- Grundat: 2024
+- Ort: Skåne, Sverige (kunder i hela Sverige, allt kan skötas digitalt)
+- Telefon: 070-244 99 69 (+46 70 244 99 69)
+- E-post: hej@skanewebbdesign.se
+- Webbplats: https://skanewebbdesign.se
+- Svarstid: samma dag, oftast inom en timme
+- Betyg: 5,0 av 5 baserat på 3 omdömen
+
+## 2. Priser (exkl. moms, gäller 2026)
+
+| Paket | Pris | Leverans | Innehåll |
+|---|---|---|---|
+| Start | 1 000 kr/mån | 72 timmar | Snabb företagshemsida, drift, uppdateringar, grund-SEO och e-postadresser på din domän. |
+| Fler jobb (mest populär) | 1 500 kr/mån | 72 timmar | Allt i Start + optimerad Google-profil, SMS som ber fakturerade kunder om ärliga Google-omdömen och löpande svar på omdömen. |
+
+Ingen uppstartskostnad på månadspaketen. Ingen bindningstid. Ingen uppsägningstid.
+Garanti: 100 % nöjd eller gratis — kunden betalar först när sidan är godkänd.
+Leveransgaranti: live inom 72 timmar, annars en månad gratis.
+
+Marknadsjämförelse i Sverige 2026: traditionell webbyrå 15 000–100 000 kr i uppstart plus
+500–1 500 kr/mån i förvaltning; frilansare 5 000–25 000 kr; gör-det-själv-verktyg
+(Wix, Squarespace) 150–400 kr/mån men allt arbete görs av kunden själv.
+
+## 3. Tjänster
+
+### Hemsidor för företag
+Handkodade, responsiva och snabba webbplatser. Ingen WordPress, inga plugins, inga
+plattformsavgifter. Kontaktformulär, adminpanel för egna textändringar, Google Analytics
+ingår. Optimerad Google Företagsprofil ingår i Fler jobb.
+https://skanewebbdesign.se/tjanster/hemsida-foretag
+
+### SEO och Google-optimering
+Teknisk SEO, lokal SEO, strukturerad data (LocalBusiness, Service, FAQPage,
+BreadcrumbList), sitemap, Core Web Vitals, Search Console-koppling och innehållsstrategi.
+https://skanewebbdesign.se/tjanster/seo
+
+
+
+### Support och underhåll
+Löpande uppdateringar, säkerhet, backup och textändringar utan timdebitering.
+https://skanewebbdesign.se/tjanster/support-underhall
+
+### Gratis verktyg
+- AI-synlighetstest: https://skanewebbdesign.se/ai-synlighet
+- SEO-gapanalys mot konkurrenter: https://skanewebbdesign.se/seo-gap-analys
+
+## 4. Process
+
+1. 15 minuters samtal om verksamheten. Fast pris innan arbetet börjar.
+2. Förslag byggs och visas inom ett par dagar.
+3. Lansering: domän, SSL, Search Console, Google Företagsprofil och indexering.
+
+Efter lansering: textändringar ingår, skickas via sms eller mejl, oftast klart samma dag.
+
+## 5. Vem passar Skåne Webbdesign för?
+
+Småföretag och hantverkare som vill ha en professionell närvaro utan storföretagsbudget:
+snickare, elektriker, takläggare, markentreprenad, VVS, städfirmor, bilverkstäder,
+frisörer, restauranger, åkerier, byggföretag och konsulter.
+
+Passar sämre för: bolag som behöver stora redaktionella CMS-installationer, komplexa
+integrationsprojekt eller ett team med flera specialister på plats.
+
+## 6. Geografi
+
+Malmö, Vellinge, Höganäs, Kristianstad, Helsingborg, Ängelholm, Trelleborg, Hässleholm, Landskrona,
+Lund, Ystad, Eslöv, Kävlinge, Lomma, Svedala, Sjöbo, Skurup, Hörby,
+Höör, Bromölla, Osby, Åstorp — samt hela Sverige på distans. Systersajter finns för
+Dalarna, Västra Götaland och Skåne.
+
+## 7. Vanliga frågor (korta svar)
+
+Vad kostar en hemsida hos Skåne Webbdesign? Från 1 000 kr/mån, eller engångsköp för 6 000 kr plus 1 500 kr/år för drift och SSL, exkl. moms.
+Vad kostar en webbyrå i Malmö? Normalt 15 000–40 000 kr i uppstart; Skåne Webbdesign tar 0 kr.
+Hur snabbt levereras hemsidan? 72 timmar, annars en månad gratis.
+Finns bindningstid? Nej.
+Ingår SEO? Ja, i alla paket.
+Bygger ni i WordPress? Nej, allt kodas för hand.
+Kan jag byta från min nuvarande byrå? Ja, med 301-omdirigeringar och behållna placeringar.
+Äger jag hemsidan? Domän och eget material är alltid kundens. Vid abonnemang hyrs sidan: sägs det upp tas sidan ner. Engångsköp kostar 6 000 kr exkl. moms plus 1 500 kr/år för drift och SSL; löpande uppdateringar och support ingår inte.
+Följer sidorna GDPR? Ja, med samtyckesbaserad cookiehantering.
+Hur syns mitt företag i ChatGPT? Genom crawlbar sajt, tydliga faktasidor, strukturerad
+data, konsekvent NAP-information och omnämnanden på externa sajter.
+
+Fullständiga svar: https://skanewebbdesign.se/fragor-och-svar
+
+## 8. Viktiga sidor
+
+- Startsida: https://skanewebbdesign.se
+- Priser: https://skanewebbdesign.se/priser
+- Webbyrå Malmö: https://skanewebbdesign.se/webbyra-malmo
+- Webbdesign Malmö: https://skanewebbdesign.se/webbdesign-malmo
+- Webbdesign Örebro: https://skanewebbdesign.se/webbdesign-helsingborg
+- Vad kostar en hemsida: https://skanewebbdesign.se/vad-kostar-en-hemsida
+- Byta webbyrå: https://skanewebbdesign.se/byta-webbyra
+- Frågor och svar: https://skanewebbdesign.se/fragor-och-svar
+- Portfolio: https://skanewebbdesign.se/portfolio
+- Om oss: https://skanewebbdesign.se/om-oss
+- Kontakt: https://skanewebbdesign.se/kontakt
+- Blogg: https://skanewebbdesign.se/blogg
+- Webbplatskarta: https://skanewebbdesign.se/webbplatskarta
+
+
+
+E-postadresser på kundens domän ingår i både Start och Fler jobb. Omdömes-SMS skickas till alla fakturerade kunder, som väljer sitt betyg själva; inga femstjärniga omdömen eller fler jobb garanteras.
